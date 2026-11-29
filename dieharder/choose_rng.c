@@ -16,7 +16,7 @@
 
 int select_rng(int gennum,char *genname,unsigned int initial_seed);
 
-void choose_rng()
+void choose_rng(void)
 {
 
  /*
@@ -289,7 +289,7 @@ int select_rng(int gennum,char *genname,unsigned int initial_seed)
  * ========================================================================
  */
 
-int select_XOR()
+int select_XOR(void)
 {
 
  int i,j;

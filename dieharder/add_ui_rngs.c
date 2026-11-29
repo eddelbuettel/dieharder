@@ -14,7 +14,7 @@
  * ========================================================================
  */
 
-void add_ui_rngs()
+void add_ui_rngs(void)
 {
  /*
   * If you are hacking dieharder to add your own rng, add it below using

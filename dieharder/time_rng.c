@@ -17,7 +17,7 @@
 
 #include "dieharder.h"
 
-void time_rng()
+void time_rng(void)
 {
 
  /*

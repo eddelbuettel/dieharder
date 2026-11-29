@@ -123,7 +123,7 @@ int user_template(Test **test,int irun)
 
 }
 
-void help_user_template()
+void help_user_template(void)
 {
 
   printf("%s",user_template_dtest.description);

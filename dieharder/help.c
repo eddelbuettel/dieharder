@@ -8,7 +8,7 @@
 
 #include "dieharder.h"
 
-void help()
+void help(void)
 {
 
  int i;
@@ -42,7 +42,7 @@ void help()
 
 }
 
-void Usage()
+void Usage(void)
 {
 
  dh_header();

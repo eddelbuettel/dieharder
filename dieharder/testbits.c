@@ -16,7 +16,7 @@
 
 #include "dieharder.h"
 
-void testbits()
+void testbits(void)
 {
 
  unsigned int input[4],output[4];

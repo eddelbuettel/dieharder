@@ -6,7 +6,7 @@
 
 #include "dieharder.h"
 
-void run_test()
+void run_test(void)
 {
 
  int i;

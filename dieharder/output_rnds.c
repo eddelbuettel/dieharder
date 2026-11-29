@@ -15,7 +15,7 @@
 
 #include "dieharder.h"
 
-void output_rnds()
+void output_rnds(void)
 {
 
  unsigned int i,j;

@@ -50,17 +50,17 @@ extern double strategy;
  Dtest *rdh_dtestptr;		/* kludge: need a global to report back to R */
 #endif
 
- void list_rngs();
- void list_tests();
- void output_rnds();
+ void list_rngs(void);
+ void list_tests(void);
+ void output_rnds(void);
  void Exit(int);
- void time_rng();
- void set_globals();
- void choose_rng();
+ void time_rng(void);
+ void set_globals(void);
+ void choose_rng(void);
  int execute_test(int);
- void run_all_tests();
- void run_test();
- void add_ui_rngs();
+ void run_all_tests(void);
+ void run_test(void);
+ void add_ui_rngs(void);
  void parsecl(int argc, char **argv);
  void output(Dtest *dtest,Test **test);
  void show_test_header(Dtest *dtest,Test **test);
