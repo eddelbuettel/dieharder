@@ -11,8 +11,8 @@
 #endif
 
 void rdh_get_pvalues(Dtest *dtest,Test **test);
-void output_rng_info();
-void output_table_line_header();
+void output_rng_info(void);
+void output_table_line_header(void);
 void output_table_line(Dtest *dtest,Test **test);
 int output_histogram(double *input,char *pvlabel,int inum,double min,double max,int nbins,char *label);
 
@@ -147,7 +147,7 @@ void rdh_get_pvalues(Dtest *dtest,Test **test)
  * This is just dieharder version/copyright information, #-delimited,
  * controlled by the THEADER bit in tflag.
  */
-void output_rng_info()
+void output_rng_info(void)
 {
 
  if(tflag & TLINE_HEADER){
@@ -223,7 +223,7 @@ void output_rng_info()
  
 }
 
-void output_table_line_header()
+void output_table_line_header(void)
 {
 
  unsigned int field = 0;

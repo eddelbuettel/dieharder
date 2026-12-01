@@ -4,7 +4,7 @@
 
 #include "dieharder.h"
 
-void set_globals()
+void set_globals(void)
 {
 
  /*
